@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.library.controller.SearchBookController"
+      spacing="20" prefWidth="500" prefHeight="450">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Search Book by ID" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <HBox spacing="10" alignment="CENTER">
+        <TextField fx:id="searchIdField" promptText="Enter Book ID" prefWidth="250"/>
+        <Button text="Search" onAction="#handleSearch" prefWidth="80"/>
+        <Button text="Clear" onAction="#handleClear" prefWidth="80"/>
+    </HBox>
+
+    <Separator/>
+
+    <Label text="Book Details" style="-fx-font-size: 16px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="15" vgap="15">
+        <Label text="Book ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultBookIdLabel" GridPane.rowIndex="0" GridPane.columnIndex="1"/>
+
+        <Label text="Title:" GridPane.rowIndex="1" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultTitleLabel" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Author:" GridPane.rowIndex="2" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultAuthorLabel" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="ISBN:" GridPane.rowIndex="3" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultIsbnLabel" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Publication Year:" GridPane.rowIndex="4" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultYearLabel" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Genre:" GridPane.rowIndex="5" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultGenreLabel" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Available Copies:" GridPane.rowIndex="6" GridPane.columnIndex="0"
+               style="-fx-font-weight: bold;"/>
+        <Label fx:id="resultCopiesLabel" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="130" prefWidth="150"/>
+            <ColumnConstraints minWidth="250" prefWidth="300"/>
+        </columnConstraints>
+    </GridPane>
+</VBox>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.library.controller.ViewBooksController"
+      spacing="15" prefWidth="900" prefHeight="500">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Book List" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <TableView fx:id="bookTable" VBox.vgrow="ALWAYS">
+        <columns>
+            <TableColumn fx:id="bookIdColumn" text="Book ID" prefWidth="80"/>
+            <TableColumn fx:id="titleColumn" text="Title" prefWidth="150"/>
+            <TableColumn fx:id="authorColumn" text="Author" prefWidth="120"/>
+            <TableColumn fx:id="isbnColumn" text="ISBN" prefWidth="120"/>
+            <TableColumn fx:id="publicationYearColumn" text="Year" prefWidth="80"/>
+            <TableColumn fx:id="genreColumn" text="Genre" prefWidth="100"/>
+            <TableColumn fx:id="availableCopiesColumn" text="Copies" prefWidth="80"/>
+        </columns>
+    </TableView>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Edit" onAction="#handleEdit" prefWidth="100"/>
+        <Button text="Delete" onAction="#handleDelete" prefWidth="100"/>
+        <Button text="Refresh" onAction="#handleRefresh" prefWidth="100"/>
+    </HBox>
+</VBox>

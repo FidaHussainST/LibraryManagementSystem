@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.library.controller.EditBookController"
+      spacing="15" prefWidth="450" prefHeight="450">
+    <padding>
+        <Insets top="20" right="20" bottom="20" left="20"/>
+    </padding>
+
+    <Label text="Edit Book" style="-fx-font-size: 20px; -fx-font-weight: bold;"/>
+
+    <GridPane hgap="10" vgap="15">
+        <Label text="Book ID:" GridPane.rowIndex="0" GridPane.columnIndex="0"/>
+        <TextField fx:id="bookIdField" GridPane.rowIndex="0" GridPane.columnIndex="1"
+                   editable="false" style="-fx-opacity: 0.6;"/>
+
+        <Label text="Title:" GridPane.rowIndex="1" GridPane.columnIndex="0"/>
+        <TextField fx:id="titleField" GridPane.rowIndex="1" GridPane.columnIndex="1"/>
+
+        <Label text="Author:" GridPane.rowIndex="2" GridPane.columnIndex="0"/>
+        <TextField fx:id="authorField" GridPane.rowIndex="2" GridPane.columnIndex="1"/>
+
+        <Label text="ISBN:" GridPane.rowIndex="3" GridPane.columnIndex="0"/>
+        <TextField fx:id="isbnField" GridPane.rowIndex="3" GridPane.columnIndex="1"/>
+
+        <Label text="Publication Year:" GridPane.rowIndex="4" GridPane.columnIndex="0"/>
+        <TextField fx:id="publicationYearField" GridPane.rowIndex="4" GridPane.columnIndex="1"/>
+
+        <Label text="Genre:" GridPane.rowIndex="5" GridPane.columnIndex="0"/>
+        <TextField fx:id="genreField" GridPane.rowIndex="5" GridPane.columnIndex="1"/>
+
+        <Label text="Available Copies:" GridPane.rowIndex="6" GridPane.columnIndex="0"/>
+        <TextField fx:id="availableCopiesField" GridPane.rowIndex="6" GridPane.columnIndex="1"/>
+
+        <columnConstraints>
+            <ColumnConstraints minWidth="120" prefWidth="120"/>
+            <ColumnConstraints minWidth="250" prefWidth="280"/>
+        </columnConstraints>
+    </GridPane>
+
+    <HBox spacing="10" alignment="CENTER">
+        <Button text="Update" onAction="#handleUpdate" prefWidth="100"/>
+        <Button text="Cancel" onAction="#handleCancel" prefWidth="100"/>
+    </HBox>
+</VBox>

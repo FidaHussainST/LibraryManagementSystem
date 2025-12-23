@@ -1,0 +1,78 @@
+[2025-11-01 02:11:13] [INFO] Application started
+[2025-11-01 02:11:14] [INFO] Main window displayed successfully
+[2025-11-01 02:11:20] [INFO] Opening Add Book window
+[2025-11-01 02:11:20] [INFO] BookService initialized
+[2025-11-01 02:12:39] [ERROR] Failed to add book: Publication year must be between 1000 and 2100
+[2025-11-01 02:12:46] [INFO] Book added: Book{bookId='11001', title='computer statistics', author='john', isbn='4343', publicationYear=1000, genre='fantasy', availableCopies=54}
+[2025-11-01 02:12:49] [INFO] Opening View Books window
+[2025-11-01 02:12:49] [INFO] Books list loaded: 1 books
+[2025-11-01 02:12:53] [INFO] Opening Edit Book window for ID: 11001
+[2025-11-01 02:12:58] [INFO] Book updated: Book{bookId='11001', title='computer statistics', author='john2', isbn='4343', publicationYear=1000, genre='fantasy', availableCopies=54}
+[2025-11-01 02:12:59] [INFO] Books list loaded: 1 books
+[2025-11-01 02:13:01] [INFO] Books list loaded: 1 books
+[2025-11-01 02:13:06] [INFO] Opening View Books window
+[2025-11-01 02:13:06] [INFO] Books list loaded: 1 books
+[2025-11-01 02:13:11] [INFO] Opening About window
+[2025-11-01 02:13:11] [INFO] About window opened
+[2025-11-01 02:13:23] [INFO] Application closed
+[2025-11-01 02:14:43] [INFO] Application started
+[2025-11-01 02:14:44] [INFO] Main window displayed successfully
+[2025-11-01 02:14:48] [INFO] Opening View Books window
+[2025-11-01 02:14:48] [INFO] BookService initialized
+[2025-11-01 02:14:48] [INFO] Books list loaded: 0 books
+[2025-11-01 02:14:52] [INFO] Opening About window
+[2025-11-01 02:14:52] [INFO] About window opened
+[2025-11-01 02:14:58] [INFO] Opening Add Book window
+[2025-11-01 02:15:02] [INFO] Application closed
+[2025-11-02 17:37:18] [INFO] Application started
+[2025-11-02 17:37:20] [INFO] Main window displayed successfully
+[2025-11-02 17:37:23] [INFO] Opening About window
+[2025-11-02 17:37:23] [INFO] About window opened
+[2025-11-02 17:37:30] [INFO] Application closed
+[2025-11-02 17:38:15] [INFO] Application started
+[2025-11-02 17:38:16] [INFO] Main window displayed successfully
+[2025-11-02 17:38:18] [INFO] Opening About window
+[2025-11-02 17:38:18] [INFO] About window opened
+[2025-11-02 17:38:32] [INFO] Application closed
+[2025-11-22 23:51:50] [INFO] Application started
+[2025-11-22 23:51:52] [INFO] Main window displayed successfully
+[2025-11-22 23:52:03] [INFO] Opening View Books window
+[2025-11-22 23:52:03] [INFO] Sending GET request for all books
+[2025-11-22 23:52:03] [INFO] No books found in database
+[2025-11-22 23:52:03] [INFO] Books list loaded from server: 0 books
+[2025-11-22 23:52:10] [INFO] Opening Add Book window
+[2025-11-22 23:52:39] [INFO] Sending POST request to add book: 1001
+[2025-11-22 23:52:39] [INFO] Book added successfully: 1001
+[2025-11-22 23:52:44] [INFO] Opening View Books window
+[2025-11-22 23:52:44] [INFO] Sending GET request for all books
+[2025-11-22 23:52:44] [INFO] Retrieved 1 books
+[2025-11-22 23:52:44] [INFO] Books list loaded from server: 1 books
+[2025-11-22 23:52:49] [INFO] Opening Edit Book window for ID: 1001
+[2025-11-22 23:52:54] [INFO] Sending PUT request to update book: 1001
+[2025-11-22 23:52:54] [INFO] Book updated successfully: 1001
+[2025-11-22 23:52:56] [INFO] Sending GET request for all books
+[2025-11-22 23:52:56] [INFO] Retrieved 1 books
+[2025-11-22 23:52:56] [INFO] Books list loaded from server: 1 books
+[2025-11-22 23:53:00] [INFO] Sending GET request for all books
+[2025-11-22 23:53:00] [INFO] Retrieved 1 books
+[2025-11-22 23:53:00] [INFO] Books list loaded from server: 1 books
+[2025-11-22 23:53:05] [INFO] Sending DELETE request for book: 1001
+[2025-11-22 23:53:05] [INFO] Book deleted successfully: 1001
+[2025-11-22 23:53:07] [INFO] Sending GET request for all books
+[2025-11-22 23:53:07] [INFO] No books found in database
+[2025-11-22 23:53:07] [INFO] Books list loaded from server: 0 books
+[2025-11-22 23:53:12] [INFO] Opening Search Book window
+[2025-11-22 23:53:16] [INFO] Opening Add Book window
+[2025-11-22 23:53:34] [WARNING] Invalid number format: For input string: "K"
+[2025-11-22 23:53:41] [INFO] Sending POST request to add book: 2323
+[2025-11-22 23:53:41] [INFO] Book added successfully: 2323
+[2025-11-22 23:53:45] [INFO] Opening Search Book window
+[2025-11-22 23:53:49] [INFO] Sending GET request for book ID: 2323
+[2025-11-22 23:53:49] [INFO] Book retrieved successfully: 2323
+[2025-11-22 23:53:49] [INFO] Book found: 2323
+[2025-11-22 23:53:53] [INFO] Sending GET request for book ID: 2324
+[2025-11-22 23:53:53] [WARNING] Book not found with ID: 2324
+[2025-11-22 23:53:53] [WARNING] Book not found: Book not found with ID: 2324
+[2025-11-22 23:53:59] [INFO] Opening About window
+[2025-11-22 23:53:59] [INFO] About window opened
+[2025-11-22 23:54:07] [INFO] Exit requested by user
